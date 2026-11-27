@@ -51,6 +51,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [44-16473-31fc8b9](./44-16473-31fc8b9/) | [#16473](https://github.com/web-infra-dev/rspack/pull/16473) | [`31fc8b9`](https://github.com/web-infra-dev/rspack/commit/31fc8b98224fb701924424f53f9ea1af87d44e8e) | Shared fallback compilation fails when compression deletes original JavaScript assets |
 | [45-16473-934a07b](./45-16473-934a07b/) | [#16473](https://github.com/web-infra-dev/rspack/pull/16473) | [`934a07b`](https://github.com/web-infra-dev/rspack/commit/934a07b0b2ec49bec78ce459a9ae88d215efdc0d) | Replacing a shared fallback asset before stage 2501 makes a working build fail |
 | [46-16651-345e82f](./46-16651-345e82f/) | [#16651](https://github.com/web-infra-dev/rspack/pull/16651) | [`345e82f`](https://github.com/web-infra-dev/rspack/commit/345e82f85244ce7d430bf9b11e4b30cc01a883ac) | A bundled descendant's external runs before an earlier external initializer |
+| [47-16849-39e430d](./47-16849-39e430d/) | [#16849](https://github.com/web-infra-dev/rspack/pull/16849) | [`39e430d`](https://github.com/web-infra-dev/rspack/commit/39e430dacdedb8e16c2fae3eef7db0b9c47405c2) | The deprecated copyPermissions option drops virtual file permissions |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -203,4 +204,11 @@ The verifier performs a native ESM control and eight live builds/executions:
 
 ```sh
 node 46-16651-345e82f/verify.mjs
+```
+
+Case 47 uses the published Rspack 2.3.4 control and a checkout built at the
+reviewed head. Follow the setup in the case README and run the live comparison.
+
+```sh
+RSPACK_PR_ROOT=/path/to/rspack node 47-16849-39e430d/verify.mjs
 ```

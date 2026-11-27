@@ -1,0 +1,7 @@
+{
+  "name": "copy-permissions-virtual-file-repro",
+  "private": true,
+  "dependencies": {
+    "@rspack/core": "2.3.4"
+  }
+}
