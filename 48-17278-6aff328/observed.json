@@ -1,0 +1,29 @@
+{
+  "node": "v24.22.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "revisions": {
+    "base": "149bce0b5035aadd8e710545c2fd5d3cac73cbf3",
+    "head": "6aff328967db76b5180746923cbb54a34d3f95cd"
+  },
+  "base": {
+    "assignment": {
+      "markerKept": true,
+      "bundleWritten": false
+    },
+    "getter": {
+      "markerKept": true,
+      "bundleWritten": false
+    }
+  },
+  "head": {
+    "assignment": {
+      "markerKept": true,
+      "bundleWritten": false
+    },
+    "getter": {
+      "markerKept": false,
+      "bundleWritten": true
+    }
+  }
+}

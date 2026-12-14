@@ -52,6 +52,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [45-16473-934a07b](./45-16473-934a07b/) | [#16473](https://github.com/web-infra-dev/rspack/pull/16473) | [`934a07b`](https://github.com/web-infra-dev/rspack/commit/934a07b0b2ec49bec78ce459a9ae88d215efdc0d) | Replacing a shared fallback asset before stage 2501 makes a working build fail |
 | [46-16651-345e82f](./46-16651-345e82f/) | [#16651](https://github.com/web-infra-dev/rspack/pull/16651) | [`345e82f`](https://github.com/web-infra-dev/rspack/commit/345e82f85244ce7d430bf9b11e4b30cc01a883ac) | A bundled descendant's external runs before an earlier external initializer |
 | [47-16849-39e430d](./47-16849-39e430d/) | [#16849](https://github.com/web-infra-dev/rspack/pull/16849) | [`39e430d`](https://github.com/web-infra-dev/rspack/commit/39e430dacdedb8e16c2fae3eef7db0b9c47405c2) | The deprecated copyPermissions option drops virtual file permissions |
+| [48-17278-6aff328](./48-17278-6aff328/) | [#17278](https://github.com/web-infra-dev/rspack/pull/17278) | [`6aff328`](https://github.com/web-infra-dev/rspack/commit/6aff328967db76b5180746923cbb54a34d3f95cd) | An outputFileSystem getter returning `null` still allows disk cleanup and writes |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -211,4 +212,10 @@ reviewed head. Follow the setup in the case README and run the live comparison.
 
 ```sh
 RSPACK_PR_ROOT=/path/to/rspack node 47-16849-39e430d/verify.mjs
+```
+
+Case 48 compares two built Rspack checkouts and runs four isolated builds.
+
+```sh
+RSPACK_BASE_ROOT=/path/to/base RSPACK_PR_ROOT=/path/to/head node 48-17278-6aff328/verify.mjs
 ```
