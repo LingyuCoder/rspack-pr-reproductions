@@ -1,0 +1,8 @@
+{
+  "name": "rspack-watch-case-53-17831-ebb33aa",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "verify": "node verify.mjs" },
+  "dependencies": { "watchpack": "2.8.1" }
+}

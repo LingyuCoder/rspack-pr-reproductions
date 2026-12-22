@@ -1,0 +1,88 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "osRelease": "25.6.0",
+  "node": "v22.16.0",
+  "watchpack": "2.8.1",
+  "sha256": {
+    "base": "a54b62d091d1871ce85c557a6afabbcc691d3041cbd4c9f35f161491da79c05e",
+    "pr": "2c3db538124b9fd9f444640a5b46b61e068a6f7cbf5f98191b35bff0c811565c"
+  },
+  "results": [
+    {
+      "engine": "base",
+      "filter": "regex",
+      "before": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "newTarget": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "oldTarget": [
+        "witness.js"
+      ]
+    },
+    {
+      "engine": "pr",
+      "filter": "regex",
+      "before": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "newTarget": [
+        "witness.js"
+      ],
+      "oldTarget": [
+        "current/file.js",
+        "witness.js"
+      ]
+    },
+    {
+      "engine": "watchpack",
+      "filter": "regex",
+      "before": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "newTarget": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "oldTarget": [
+        "witness.js"
+      ]
+    },
+    {
+      "engine": "pr",
+      "filter": "none",
+      "before": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "newTarget": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "oldTarget": [
+        "witness.js"
+      ]
+    },
+    {
+      "engine": "pr",
+      "filter": "function",
+      "before": [
+        "current/file.js",
+        "witness.js"
+      ],
+      "newTarget": [
+        "witness.js"
+      ],
+      "oldTarget": [
+        "current/file.js",
+        "witness.js"
+      ]
+    }
+  ]
+}

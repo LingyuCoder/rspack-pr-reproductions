@@ -57,6 +57,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [50-17776-e4b7939](./50-17776-e4b7939/) | [#17776](https://github.com/web-infra-dev/rspack/pull/17776) | [`e4b7939`](https://github.com/web-infra-dev/rspack/commit/e4b7939ef6838d6c66dc4b88161683e9017b8f82) | A runtime CommonJS property check enters a branch with an unbound import |
 | [51-17798-45f31c7](./51-17798-45f31c7/) | [#17798](https://github.com/web-infra-dev/rspack/pull/17798) | [`45f31c7`](https://github.com/web-infra-dev/rspack/commit/45f31c7dd8d1bc389903df371fe05922a7868c24) | Inlining an export inserts a semicolon inside a parenthesized expression after a postfix update |
 | [52-17968-5e9effd](./52-17968-5e9effd/) | [#17968](https://github.com/web-infra-dev/rspack/pull/17968) | [`5e9effd`](https://github.com/web-infra-dev/rspack/commit/5e9effd3442ef34723fa6686911a706b10e3f5f2) | Dojang rejects parentheses around the iterable in a `for ... in` template |
+| [53-17831-ebb33aa](./53-17831-ebb33aa/) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | [`ebb33aa`](https://github.com/web-infra-dev/rspack/commit/ebb33aa723a5ed0694b0a709eaef79218bae4b28) | Ignoring a directory symlink leaves watched files bound to its old target |
+| [54-17831-ebb33aa](./54-17831-ebb33aa/) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | [`ebb33aa`](https://github.com/web-infra-dev/rspack/commit/ebb33aa723a5ed0694b0a709eaef79218bae4b28) | Removing dependencies sharing a directory symlink takes quadratic time |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -251,4 +253,14 @@ compares three loop headers with and without parentheses.
 
 ```sh
 RSPACK_ROOT=/path/to/rspack node 52-17968-5e9effd/verify.mjs
+```
+
+Cases 53 and 54 use the macOS arm64 native bindings from the base and PR CI
+jobs. Follow each README to download the libraries or set `BASE_BINDING` and
+`PR_BINDING`. Case 53 also checks Watchpack 2.8.1.
+
+```sh
+npm ci --prefix 53-17831-ebb33aa
+node 53-17831-ebb33aa/verify.mjs
+node 54-17831-ebb33aa/verify.mjs
 ```
