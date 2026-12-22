@@ -53,6 +53,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [46-16651-345e82f](./46-16651-345e82f/) | [#16651](https://github.com/web-infra-dev/rspack/pull/16651) | [`345e82f`](https://github.com/web-infra-dev/rspack/commit/345e82f85244ce7d430bf9b11e4b30cc01a883ac) | A bundled descendant's external runs before an earlier external initializer |
 | [47-16849-39e430d](./47-16849-39e430d/) | [#16849](https://github.com/web-infra-dev/rspack/pull/16849) | [`39e430d`](https://github.com/web-infra-dev/rspack/commit/39e430dacdedb8e16c2fae3eef7db0b9c47405c2) | The deprecated copyPermissions option drops virtual file permissions |
 | [48-17278-6aff328](./48-17278-6aff328/) | [#17278](https://github.com/web-infra-dev/rspack/pull/17278) | [`6aff328`](https://github.com/web-infra-dev/rspack/commit/6aff328967db76b5180746923cbb54a34d3f95cd) | An outputFileSystem getter returning `null` still allows disk cleanup and writes |
+| [49-17968-061f136](./49-17968-061f136/) | [#17968](https://github.com/web-infra-dev/rspack/pull/17968) | [`061f136`](https://github.com/web-infra-dev/rspack/commit/061f13610e0e47a034bf8e37561b628877fb934e) | Dojang rejects a previously working path ending in two backslashes after café |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -218,4 +219,11 @@ Case 48 compares two built Rspack checkouts and runs four isolated builds.
 
 ```sh
 RSPACK_BASE_ROOT=/path/to/base RSPACK_PR_ROOT=/path/to/head node 48-17278-6aff328/verify.mjs
+```
+
+Case 49 builds the Dojang probe in temporary source trees. Use a Rspack
+checkout containing the merge base and PR head.
+
+```sh
+RSPACK_ROOT=/path/to/rspack node 49-17968-061f136/verify.mjs
 ```

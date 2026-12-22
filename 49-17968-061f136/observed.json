@@ -1,0 +1,37 @@
+{
+  "revisions": {
+    "base": "1f6424f52ea8f411b0fa2a9dd3d5836798d532e6",
+    "head": "061f13610e0e47a034bf8e37561b628877fb934e"
+  },
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "base": {
+    "asciiFolder": {
+      "addError": "template '\"C:\\\\cafe\\\\\"' does not have terminated \" for string."
+    },
+    "escapedQuote": {
+      "rendered": "a\\\"b"
+    },
+    "folder": {
+      "rendered": "<script>const dir = \"C:\\\\café\\\\\";</script>"
+    },
+    "noTrailingSlash": {
+      "rendered": "C:\\\\café"
+    }
+  },
+  "head": {
+    "asciiFolder": {
+      "addError": "template '\"C:\\\\cafe\\\\\"' does not have terminated \" for string."
+    },
+    "escapedQuote": {
+      "rendered": "a\\\"b"
+    },
+    "folder": {
+      "addError": "template '\"C:\\\\café\\\\\"' does not have terminated \" for string."
+    },
+    "noTrailingSlash": {
+      "rendered": "C:\\\\café"
+    }
+  }
+}
