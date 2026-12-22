@@ -1,0 +1,22 @@
+{
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "revisions": {
+    "base": "21d2d4c2f4fd68bb0ab48adf0762185f725ab96d",
+    "head": "e4b7939ef6838d6c66dc4b88161683e9017b8f82"
+  },
+  "native": "2",
+  "base": {
+    "rspackVersion": "2.4.0-beta.0",
+    "production": "fallback",
+    "development": "fallback",
+    "providedExportsOff": "2"
+  },
+  "head": {
+    "rspackVersion": "2.4.0-beta.0",
+    "production": "ReferenceError: config is not defined",
+    "development": "ReferenceError: config is not defined",
+    "providedExportsOff": "2"
+  }
+}
