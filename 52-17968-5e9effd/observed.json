@@ -1,0 +1,49 @@
+{
+  "revisions": {
+    "base": "1f6424f52ea8f411b0fa2a9dd3d5836798d532e6",
+    "head": "5e9effd3442ef34723fa6686911a706b10e3f5f2"
+  },
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "base": {
+    "array": {
+      "rendered": "AB"
+    },
+    "arrayGrouped": {
+      "rendered": "AB"
+    },
+    "files": {
+      "rendered": "main.js"
+    },
+    "filesGrouped": {
+      "rendered": "main.js"
+    },
+    "range": {
+      "rendered": "012"
+    },
+    "rangeGrouped": {
+      "rendered": "012"
+    }
+  },
+  "head": {
+    "array": {
+      "rendered": "AB"
+    },
+    "arrayGrouped": {
+      "addError": "Unexpected token after expression: Some(ParenOpen)"
+    },
+    "files": {
+      "rendered": "main.js"
+    },
+    "filesGrouped": {
+      "addError": "Unexpected token after expression: Some(ParenOpen)"
+    },
+    "range": {
+      "rendered": "012"
+    },
+    "rangeGrouped": {
+      "addError": "Unexpected token after expression: Some(ParenOpen)"
+    }
+  }
+}

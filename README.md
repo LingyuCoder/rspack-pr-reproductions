@@ -56,6 +56,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [49-17968-061f136](./49-17968-061f136/) | [#17968](https://github.com/web-infra-dev/rspack/pull/17968) | [`061f136`](https://github.com/web-infra-dev/rspack/commit/061f13610e0e47a034bf8e37561b628877fb934e) | Dojang rejects a previously working path ending in two backslashes after café |
 | [50-17776-e4b7939](./50-17776-e4b7939/) | [#17776](https://github.com/web-infra-dev/rspack/pull/17776) | [`e4b7939`](https://github.com/web-infra-dev/rspack/commit/e4b7939ef6838d6c66dc4b88161683e9017b8f82) | A runtime CommonJS property check enters a branch with an unbound import |
 | [51-17798-45f31c7](./51-17798-45f31c7/) | [#17798](https://github.com/web-infra-dev/rspack/pull/17798) | [`45f31c7`](https://github.com/web-infra-dev/rspack/commit/45f31c7dd8d1bc389903df371fe05922a7868c24) | Inlining an export inserts a semicolon inside a parenthesized expression after a postfix update |
+| [52-17968-5e9effd](./52-17968-5e9effd/) | [#17968](https://github.com/web-infra-dev/rspack/pull/17968) | [`5e9effd`](https://github.com/web-infra-dev/rspack/commit/5e9effd3442ef34723fa6686911a706b10e3f5f2) | Dojang rejects parentheses around the iterable in a `for ... in` template |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -243,4 +244,11 @@ live comparison.
 
 ```sh
 RSPACK_BASE_ROOT=/path/to/base RSPACK_PR_ROOT=/path/to/head node 51-17798-45f31c7/verify.mjs
+```
+
+Case 52 builds the Dojang probe against the merge base and PR head and
+compares three loop headers with and without parentheses.
+
+```sh
+RSPACK_ROOT=/path/to/rspack node 52-17968-5e9effd/verify.mjs
 ```
