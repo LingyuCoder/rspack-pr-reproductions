@@ -55,6 +55,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [48-17278-6aff328](./48-17278-6aff328/) | [#17278](https://github.com/web-infra-dev/rspack/pull/17278) | [`6aff328`](https://github.com/web-infra-dev/rspack/commit/6aff328967db76b5180746923cbb54a34d3f95cd) | An outputFileSystem getter returning `null` still allows disk cleanup and writes |
 | [49-17968-061f136](./49-17968-061f136/) | [#17968](https://github.com/web-infra-dev/rspack/pull/17968) | [`061f136`](https://github.com/web-infra-dev/rspack/commit/061f13610e0e47a034bf8e37561b628877fb934e) | Dojang rejects a previously working path ending in two backslashes after café |
 | [50-17776-e4b7939](./50-17776-e4b7939/) | [#17776](https://github.com/web-infra-dev/rspack/pull/17776) | [`e4b7939`](https://github.com/web-infra-dev/rspack/commit/e4b7939ef6838d6c66dc4b88161683e9017b8f82) | A runtime CommonJS property check enters a branch with an unbound import |
+| [51-17798-45f31c7](./51-17798-45f31c7/) | [#17798](https://github.com/web-infra-dev/rspack/pull/17798) | [`45f31c7`](https://github.com/web-infra-dev/rspack/commit/45f31c7dd8d1bc389903df371fe05922a7868c24) | Inlining an export inserts a semicolon inside a parenthesized expression after a postfix update |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -234,4 +235,12 @@ Rspack revisions. Follow the setup in the case README and run the verifier.
 
 ```sh
 RSPACK_BASE_ROOT=/path/to/base RSPACK_PR_ROOT=/path/to/head node 50-17776-e4b7939/verify.mjs
+```
+
+Case 51 compares parenthesized ESM and CommonJS expressions after a postfix
+update. Build the two revisions as described in the case README and run the
+live comparison.
+
+```sh
+RSPACK_BASE_ROOT=/path/to/base RSPACK_PR_ROOT=/path/to/head node 51-17798-45f31c7/verify.mjs
 ```

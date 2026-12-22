@@ -1,0 +1,63 @@
+{
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "revisions": {
+    "base": "7b097d2422efc6a9271b3236f0e615d6e3c4664b",
+    "head": "45f31c7dd8d1bc389903df371fe05922a7868c24"
+  },
+  "native": {
+    "esm": "1",
+    "commonjs": "1"
+  },
+  "base": {
+    "rspackVersion": "2.4.0-beta.0",
+    "production": {
+      "result": "1"
+    },
+    "concatenated": {
+      "result": "1",
+      "line": "((/* inlined export .enabled */true) && log(count))"
+    },
+    "separate": {
+      "result": "1",
+      "line": "((/* inlined export .enabled */true) && _flags_mjs__rspack_import_0/* .log */.R(count))"
+    },
+    "modern": {
+      "result": "1",
+      "line": "((/* inlined export .enabled */true) && log(count));"
+    },
+    "commonjs": {
+      "result": "1",
+      "line": "((/* inlined export .enabled */true) && console.log(count))"
+    },
+    "inlineOff": {
+      "result": "1"
+    }
+  },
+  "head": {
+    "rspackVersion": "2.4.0-beta.0",
+    "production": {
+      "error": "Chunk minification failed: Expression expected"
+    },
+    "concatenated": {
+      "result": "SyntaxError: Unexpected token ';'",
+      "line": "(;(/* inlined export .enabled */true) && log(count))"
+    },
+    "separate": {
+      "result": "SyntaxError: Unexpected token ';'",
+      "line": "(;(/* inlined export .enabled */true) && _flags_mjs__rspack_import_0/* .log */.R(count))"
+    },
+    "modern": {
+      "result": "SyntaxError: Unexpected token ';'",
+      "line": "(;(/* inlined export .enabled */true) && log(count));"
+    },
+    "commonjs": {
+      "result": "SyntaxError: Unexpected token ';'",
+      "line": "(;(/* inlined export .enabled */true) && console.log(count))"
+    },
+    "inlineOff": {
+      "result": "1"
+    }
+  }
+}
