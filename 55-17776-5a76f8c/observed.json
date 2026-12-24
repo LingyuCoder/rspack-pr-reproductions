@@ -1,0 +1,36 @@
+{
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "native": "false",
+  "base": {
+    "rspackVersion": "2.4.0-rc.0",
+    "production": {
+      "firstImport": "import*as o from\"./dep.cjs\";",
+      "result": "false"
+    },
+    "unminified": {
+      "firstImport": "import * as __rspack_external__dep_cjs_a5ddc890 from \"./dep.cjs\";",
+      "result": "false"
+    },
+    "noConcatenation": {
+      "firstImport": "import*as r from\"./dep.cjs\";",
+      "result": "false"
+    }
+  },
+  "head": {
+    "rspackVersion": "2.4.0-rc.0",
+    "production": {
+      "firstImport": "import{v2 as o,version as l}from\"./dep.cjs\";",
+      "result": "SyntaxError: Named export 'v2' not found."
+    },
+    "unminified": {
+      "firstImport": "import { v2, version } from \"./dep.cjs\";",
+      "result": "SyntaxError: Named export 'v2' not found."
+    },
+    "noConcatenation": {
+      "firstImport": "import*as r from\"./dep.cjs\";",
+      "result": "false"
+    }
+  }
+}
