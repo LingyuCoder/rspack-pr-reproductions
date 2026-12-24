@@ -1,0 +1,32 @@
+{
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "native": "1",
+  "base": {
+    "rspackVersion": "2.4.0-rc.0",
+    "production": {
+      "output": "1"
+    },
+    "separate": {
+      "output": "1",
+      "pattern": "const { default: { [i++ && false || 'longMarker']: value } }"
+    },
+    "noMangle": {
+      "output": "1"
+    }
+  },
+  "pr": {
+    "rspackVersion": "2.4.0-rc.0",
+    "production": {
+      "output": "0"
+    },
+    "separate": {
+      "output": "0",
+      "pattern": "const { default: { [/* longMarker */\"t\"]: value } }"
+    },
+    "noMangle": {
+      "output": "1"
+    }
+  }
+}

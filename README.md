@@ -60,6 +60,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [53-17831-ebb33aa](./53-17831-ebb33aa/) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | [`ebb33aa`](https://github.com/web-infra-dev/rspack/commit/ebb33aa723a5ed0694b0a709eaef79218bae4b28) | Ignoring a directory symlink leaves watched files bound to its old target |
 | [54-17831-ebb33aa](./54-17831-ebb33aa/) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | [`ebb33aa`](https://github.com/web-infra-dev/rspack/commit/ebb33aa723a5ed0694b0a709eaef79218bae4b28) | Removing dependencies sharing a directory symlink takes quadratic time |
 | [55-17776-5a76f8c](./55-17776-5a76f8c/) | [#17776](https://github.com/web-infra-dev/rspack/pull/17776) | [`5a76f8c`](https://github.com/web-infra-dev/rspack/commit/5a76f8c7e78aec8d5b884616669801e0cce17fb4) | A guarded check on an external namespace becomes a required named import |
+| [56-18041-083972d](./56-18041-083972d/) | [#18041](https://github.com/web-infra-dev/rspack/pull/18041) | [`083972d`](https://github.com/web-infra-dev/rspack/commit/083972d6352609f1464e0bdf65fdc5d28d46c56b) | Mangling a computed key drops its side effect |
+| [57-18041-083972d](./57-18041-083972d/) | [#18041](https://github.com/web-infra-dev/rspack/pull/18041) | [`083972d`](https://github.com/web-infra-dev/rspack/commit/083972d6352609f1464e0bdf65fdc5d28d46c56b) | Mangling a JSON array index produces an invalid binding |
 
 Check each case's saved evidence with Node.js 22 or newer, without installing dependencies:
 
@@ -272,4 +274,13 @@ in the case README and run the live comparison.
 
 ```sh
 RSPACK_BASE_ROOT=/path/to/base RSPACK_PR_ROOT=/path/to/head node 55-17776-5a76f8c/verify.mjs
+```
+
+Cases 56 and 57 compare the JSON destructuring output of the base and PR
+builds. Follow the case READMEs to obtain the CI bindings and build the
+JavaScript wrapper.
+
+```sh
+RSPACK_ROOT=/path/to/rspack node 56-18041-083972d/verify.mjs
+RSPACK_ROOT=/path/to/rspack node 57-18041-083972d/verify.mjs
 ```

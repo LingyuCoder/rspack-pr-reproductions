@@ -1,0 +1,32 @@
+{
+  "node": "v22.16.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "native": "10",
+  "base": {
+    "rspackVersion": "2.4.0-rc.0",
+    "production": {
+      "output": "undefined"
+    },
+    "separate": {
+      "output": "undefined",
+      "pattern": "const { default: [,,,,,,,,,,value] }"
+    },
+    "noMangle": {
+      "output": "undefined"
+    }
+  },
+  "pr": {
+    "rspackVersion": "2.4.0-rc.0",
+    "production": {
+      "error": "Invalid element in binding pattern"
+    },
+    "separate": {
+      "output": "SyntaxError: Invalid destructuring assignment target",
+      "pattern": "const { default: [,,,,,,,,,,/* 10 */\"a\"] }"
+    },
+    "noMangle": {
+      "output": "10"
+    }
+  }
+}
